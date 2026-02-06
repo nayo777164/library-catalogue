@@ -1,0 +1,14 @@
+{
+  "books": [
+    { "id": 1, "title": "Clean Code", "author": "Robert C. Martin", "isbn": "9780132350884", "category": "Programming", "available": true, "cover": "https://picsum.photos/seed/1/400/600" },
+    { "id": 2, "title": "The Pragmatic Programmer", "author": "Andrew Hunt", "isbn": "9780201616224", "category": "Programming", "available": true, "cover": "https://picsum.photos/seed/2/400/600" },
+    { "id": 3, "title": "Eloquent JavaScript", "author": "Marijn Haverbeke", "isbn": "9781593279509", "category": "Programming", "available": false, "cover": "https://picsum.photos/seed/3/400/600" }
+  ],
+  "users": [
+    { "id": 1, "name": "Admin User", "email": "admin@lib.local", "password": "adminpass", "role": "admin" },
+    { "id": 2, "name": "Jane Reader", "email": "jane@lib.local", "password": "password", "role": "user" }
+  ],
+  "borrowRecords": [
+    { "id": 1, "bookId": 3, "userId": 2, "borrowDate": "2025-12-01T10:00:00.000Z", "returnDate": null }
+  ]
+}
